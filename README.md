@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Andrew
 
-<!--
-**elwoodcello-ux/elwoodcello-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student at the University of Pittsburgh with an economics minor. I'm from Holland, Michigan, and I'll be a software engineering intern at PNC in summer 2027.
 
-Here are some ideas to get you started:
+### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Lake Michigan Shoreline Tracker](https://github.com/elwoodcello-ux/lake-michigan-shoreline-tracker)**: measuring how far the beach I grew up on moved, using satellite images and Google Earth Engine. Early prototype.
+- **[FlowFrame](https://www.flowframeapp.com/)**: a tool that helps web agencies handle scope changes and change orders.
+- **[Fluid](https://github.com/Mr-Professor-X/Fluid)**: a video call app that translates between languages. I worked on the voice pipeline.
+- **[Chicago Food Inspections](https://github.com/elwoodcello-ux/chicago-food-inspections)**: a Python and SQL pipeline analyzing 315,000+ inspection records.
+
+### Tools I use
+
+Python, Java, TypeScript, JavaScript, SQL, Google Earth Engine, Git
+
+### Find me
+
+[Website](https://andrewelwood.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/andrewelwood)
